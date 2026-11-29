@@ -70,6 +70,8 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
 <footer><div class="footer-content"><p>&copy; 2026 Crypto Earning Hub. All rights reserved. Invest time, earn crypto.</p><div class="visitor-counter"><span>Total Visitors:</span><a href="https://visitorbadge.io"><img src="https://visitorbadge.io" alt="Visitors" style="vertical-align:middle;height:24px"/></a></div></div></footer>
 <a href="#" class="scroll-top" title="Back to Top">↑</a>
 <script>
+const WORKER_URL = "https://ВАШ-ВОРКЕР.workers.dev/track";
+
 const urls = [
   "https://faucetpay.io/r/721409",
   "https://tap-coin.de/refer/user/8837",
@@ -95,8 +97,21 @@ const urls = [
   "https://koalafaucet.com/?ref=7368"
 ];
 
-document.querySelectorAll('.card .btn').forEach((btn, i) => {
-  if (urls[i]) btn.href = urls[i];
+document.querySelectorAll('.card').forEach((card, i) => {
+  const btn = card.querySelector('.btn');
+  if (!btn || !urls[i]) return;
+
+  btn.href = urls[i];
+  const siteName = (card.querySelector('h3')?.textContent || `Site #${i + 1}`).trim();
+
+  btn.addEventListener('click', () => {
+    const payload = JSON.stringify({ site: siteName });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(WORKER_URL, new Blob([payload], { type: 'application/json' }));
+    } else {
+      fetch(WORKER_URL, { method: 'POST', body: payload, keepalive: true });
+    }
+  });
 });
 </script>
 </body>
