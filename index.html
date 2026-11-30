@@ -13,10 +13,10 @@ header h1{font-size:3rem;margin-bottom:15px;background:linear-gradient(90deg,#38
 header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:25px}
 .trust-bar{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:28px;animation:fadeInUp .8s ease-out .2s backwards}
 .trust-badge{background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.3);color:#bae6fd;padding:8px 16px;border-radius:20px;font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:6px}
-.promo-banner-wrap{display:flex;justify-content:center;align-items:center;width:100%;max-width:1200px;margin-bottom:36px;padding:10px;background:rgba(30,41,59,0.45);border:1px solid rgba(255,255,255,0.08);border-radius:14px;animation:fadeInUp .8s ease-out .25s backwards}
-.promo-banner-wrap a{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
-.promo-banner-wrap a:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(56,189,248,0.25)}
-.promo-banner-wrap img{display:block;max-width:100%;height:auto}
+.promo-left{width:100%;max-width:1200px;margin-bottom:24px;display:flex;justify-content:flex-start;animation:fadeInUp .8s ease-out .25s backwards}
+.promo-left a{display:inline-block;border-radius:8px;overflow:hidden;line-height:0;transition:transform .25s ease,box-shadow .25s ease}
+.promo-left a:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(56,189,248,0.3)}
+.promo-left img{display:block;max-width:100%;height:auto}
 .container{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:25px;width:100%;max-width:1200px}
 .card{background:var(--card-bg);backdrop-filter:blur(10px);border-radius:20px;padding:30px;position:relative;display:flex;flex-direction:column;justify-content:space-between;transition:all .4s cubic-bezier(.175,.885,.32,1.275);border:1px solid rgba(255,255,255,0.08);overflow:hidden;animation:fadeInUp .8s ease-out backwards}
 .card::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(45deg,transparent,rgba(56,189,248,0.1),transparent);opacity:0;transition:opacity .4s;z-index:0}
@@ -30,6 +30,9 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
 .btn:hover::after{left:100%}
 .btn:hover{transform:scale(1.02);box-shadow:0 0 20px rgba(56,189,248,0.5);color:#fff}
 .badge{position:absolute;top:15px;right:-30px;background:#ef4444;color:#fff;font-size:.75rem;font-weight:700;padding:5px 35px;transform:rotate(45deg);box-shadow:0 2px 4px rgba(0,0,0,0.3);z-index:2}
+.badge-hit{background:#ef4444}
+.badge-top{background:#8b5cf6}
+.badge-new{background:#10b981}
 .scroll-top{position:fixed;bottom:30px;right:30px;background:var(--accent);color:#0f172a;width:50px;height:50px;border-radius:50%;display:flex;justify-content:center;align-items:center;text-decoration:none;font-size:1.5rem;font-weight:700;box-shadow:0 4px 15px rgba(56,189,248,0.4);transition:all .3s;opacity:.8;z-index:100}
 .scroll-top:hover{opacity:1;transform:translateY(-5px);background:#0ea5e9}
 footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center;border-top:1px solid rgba(255,255,255,0.1);padding-top:20px;width:100%;max-width:1200px}
@@ -38,7 +41,7 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
 .visitor-counter span{font-weight:600;color:#e2e8f0}
 @keyframes fadeInDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.card:nth-child(1){animation-delay:.1s}.card:nth-child(2){animation-delay:.15s}.card:nth-child(3){animation-delay:.2s}.card:nth-child(4){animation-delay:.25s}.card:nth-child(5){animation-delay:.3s}.card:nth-child(6){animation-delay:.35s}
+.card:nth-child(1){animation-delay:.05s}.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.11s}.card:nth-child(4){animation-delay:.14s}.card:nth-child(5){animation-delay:.17s}.card:nth-child(6){animation-delay:.2s}
 </style>
 </head>
 <body>
@@ -47,70 +50,77 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
 <p>Join the best trusted faucets, PTC sites, and crypto platforms via my referral links. Start earning free crypto today!</p>
 </header>
 <div class="trust-bar"><div class="trust-badge">✅ Instant Payouts</div><div class="trust-badge">🔒 Secure & Trusted</div><div class="trust-badge">⚡ High Rates</div></div>
-<div class="promo-banner-wrap">
+
+<div class="promo-left">
   <a href="https://triplefaucet.com/U_BGHUD1ZEWWG06T" target="_blank" rel="noopener noreferrer">
     <img src="https://triplefaucet.com/assets/images/promo/banner-468x60-light.png" width="468" height="60" alt="Earn free TRIPLE at triplefaucet.com">
   </a>
 </div>
+
 <div class="container">
-<div class="card">
-  <div class="badge" style="background:#10b981">NEW</div>
-  <div class="card-content">
-    <h3>💎 TripleFaucet</h3>
-    <p>Brand new multi-currency faucet with generous payouts. Grab your free crypto daily with fast withdrawals.</p>
-  </div>
-  <a href="https://triplefaucet.com/U_BGHUD1ZEWWG06T" target="_blank" rel="noopener noreferrer" class="btn">Join TripleFaucet</a>
+  <!-- HIT (11) -->
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>💳 FaucetPay</h3><p>The ultimate micro-wallet for crypto earners with instant faucet claims and coin swaps.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join FaucetPay</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>📢 adBTC</h3><p>Earn Bitcoin by surfing websites, viewing active window ads, and completing tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start on adBTC</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>🎁 RewardJoy</h3><p>Earn rewards by completing offers, tasks, and regular crypto claims.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start on RewardJoy</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>🪙 Tap Coin</h3><p>A fun platform to collect coins and build up your crypto balance.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Tap Coin</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>🔥 FireFaucet</h3><p>Automated crypto faucet with leveling bonuses, auto-claims, and multiple currencies.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join FireFaucet</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>📺 Coinadster</h3><p>Earn crypto by viewing PTC ads and completing quick online activities.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">View Ads & Earn</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>🤖 DutchyCorp AutoFaucet</h3><p>Legendary autofaucet. Set it and forget it — earn crypto passively while you browse.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Auto-Earning</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>💰 Nevcoins</h3><p>Trusted crypto earning club. Claim faucets, complete offers, and earn passive income.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Nevcoins</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>🖱️ EarnClickHub</h3><p>Earn crypto by viewing ads and completing simple clicks every day.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Earning</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>⚡ Crinf</h3><p>Reliable crypto faucet and earning hub with straightforward rewards.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Go to Crinf</a></div>
+  <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>🔄 BestChange</h3><p>Trusted e-currency and crypto exchanger monitor with the best rates and a built-in BTC faucet.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Visit BestChange</a></div>
+
+  <!-- TOP (1) -->
+  <div class="card"><div class="badge badge-top">TOP</div><div class="card-content"><h3>📈 Scalelup</h3><p>Discover a new way to earn crypto with a clean interface and multiple earning options.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Explore Scalelup</a></div>
+
+  <!-- NEW (11) -->
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💎 TripleFaucet</h3><p>Brand new multi-currency faucet with generous payouts. Grab your free crypto daily with fast withdrawals.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join TripleFaucet</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>⛏️ IA Miner</h3><p>Explore crypto mining and earning opportunities with a clean and straightforward dashboard.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join IA Miner</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💼 Viecrypto</h3><p>Complete simple tasks and micro-jobs to earn crypto. Fast payouts and reliable support.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Viecrypto</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💎 FreeBNB Pro</h3><p>Platform to earn free BNB with regular claims and simple tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Earning BNB</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🟠 BTC Lux</h3><p>Premium Bitcoin faucet with fast claims and rewarding bonuses.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim Bitcoin</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🟡 BNB Free</h3><p>Claim free Binance Coin (BNB) with regular rolls and easy rewards.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim BNB</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💧 BitFaucet</h3><p>Fast and reliable Litecoin faucet with instant payouts and a smooth interface.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim LTC Now</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🐨 KoalaFaucet</h3><p>Easy and rewarding crypto faucet. Claim free coins regularly with fast payouts.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join KoalaFaucet</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🐼 Panda Faucet</h3><p>Fun and rewarding crypto faucet. Join the panda community and start collecting coins!</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Panda Faucet</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🧊 Chill Faucet</h3><p>The most relaxing way to earn crypto. Claim your free coins with zero stress.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Chill & Earn</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>⚪ LiteTap</h3><p>Fast and easy Litecoin faucet. Tap to claim your LTC rewards every few minutes.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Tap for LTC</a></div>
 </div>
-<div class="card"><div class="badge">TOP</div><div class="card-content"><h3>💳 FaucetPay</h3><p>The ultimate micro-wallet for crypto earners...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join FaucetPay</a></div>
-<div class="card"><div class="card-content"><h3>🪙 Tap Coin</h3><p>A fun platform to collect coins...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Tap Coin</a></div>
-<div class="card"><div class="card-content"><h3>🟡 BNB Free</h3><p>Claim free Binance Coin (BNB)...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim BNB</a></div>
-<div class="card"><div class="card-content"><h3>🖱️ EarnClickHub</h3><p>Earn crypto by viewing ads...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Earning</a></div>
-<div class="card"><div class="card-content"><h3>🔥 FireFaucet</h3><p>Automated crypto faucet...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join FireFaucet</a></div>
-<div class="card"><div class="card-content"><h3>🎁 RewardJoy</h3><p>Earn rewards by completing offers...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start on RewardJoy</a></div>
-<div class="card"><div class="card-content"><h3>🟠 BTC Lux</h3><p>Premium Bitcoin faucet...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim Bitcoin</a></div>
-<div class="card"><div class="card-content"><h3>💎 FreeBNB Pro</h3><p>Platform to earn free BNB...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Earning BNB</a></div>
-<div class="card"><div class="card-content"><h3>⚡ Crinf</h3><p>Reliable crypto faucet...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Go to Crinf</a></div>
-<div class="card"><div class="card-content"><h3>📺 Coinadster</h3><p>Earn crypto by viewing PTC ads...</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">View Ads & Earn</a></div>
-<div class="card"><div class="card-content"><h3>💰 Nevcoins</h3><p>Trusted crypto earning club. Claim faucets, complete offers, and earn passive income.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Nevcoins</a></div>
-<div class="card"><div class="badge" style="background:#10b981">BEST</div><div class="card-content"><h3>🤖 DutchyCorp AutoFaucet</h3><p>Legendary autofaucet. Set it and forget it — earn crypto passively while you browse.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Auto-Earning</a></div>
-<div class="card"><div class="card-content"><h3>💼 Viecrypto</h3><p>Complete simple tasks and micro-jobs to earn crypto. Fast payouts and reliable support.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Viecrypto</a></div>
-<div class="card"><div class="card-content"><h3>📈 Scalelup</h3><p>Discover a new way to earn crypto with a clean interface and multiple earning options.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Explore Scalelup</a></div>
-<div class="card"><div class="card-content"><h3>🧊 Chill Faucet</h3><p>The most relaxing way to earn crypto. Claim your free coins with zero stress.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Chill & Earn</a></div>
-<div class="card"><div class="card-content"><h3>⚪ LiteTap</h3><p>Fast and easy Litecoin faucet. Tap to claim your LTC rewards every few minutes.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Tap for LTC</a></div>
-<div class="card"><div class="card-content"><h3>🐼 Panda Faucet</h3><p>Fun and rewarding crypto faucet. Join the panda community and start collecting coins!</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Panda Faucet</a></div>
-<div class="card"><div class="card-content"><h3>📢 adBTC</h3><p>Earn Bitcoin by surfing websites, viewing active window ads, and completing tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start on adBTC</a></div>
-<div class="card"><div class="card-content"><h3>⛏️ IA Miner</h3><p>Explore crypto mining and earning opportunities with a clean and straightforward dashboard.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join IA Miner</a></div>
-<div class="card"><div class="badge" style="background:#f59e0b">NEW</div><div class="card-content"><h3>💧 BitFaucet</h3><p>Fast and reliable Litecoin faucet with instant payouts and a smooth interface.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim LTC Now</a></div>
-<div class="card"><div class="card-content"><h3>🔄 BestChange</h3><p>Trusted e-currency and crypto exchanger monitor with the best rates and a built-in BTC faucet.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Visit BestChange</a></div>
-<div class="card"><div class="badge" style="background:#f59e0b">NEW</div><div class="card-content"><h3>🐨 KoalaFaucet</h3><p>Easy and rewarding crypto faucet. Claim free coins regularly with fast payouts.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join KoalaFaucet</a></div>
-</div>
+
 <footer><div class="footer-content"><p>&copy; 2026 Crypto Earning Hub. All rights reserved. Invest time, earn crypto.</p><div class="visitor-counter"><span>Total Visitors:</span><a href="https://visitorbadge.io"><img src="https://visitorbadge.io" alt="Visitors" style="vertical-align:middle;height:24px"/></a></div></div></footer>
 <a href="#" class="scroll-top" title="Back to Top">↑</a>
+
 <script>
 const urls = [
-  "https://triplefaucet.com/U_BGHUD1ZEWWG06T", // TripleFaucet (NEW)
+  // HIT
   "https://faucetpay.io/r/721409",
-  "https://tap-coin.de/refer/user/8837",
-  "https://bnbfree.app/?r=1530",
-  "https://earnclickhub.com/index.php?ref=29434",
-  "https://firefaucet.win/ref/482065",
-  "https://www.rewardjoy.com/?r=westrock",
-  "https://btclux.io/?ref=west1000",
-  "https://freebnb.pro?ref=qGcNnz6pxq",
-  "https://crinf.net/?login=true&ref=35954",
-  "https://coinadster.com/?ref=349503",
-  "https://nevcoins.club/?ref=12681",
-  "https://autofaucet.dutchycorp.space/?r=west1000",
-  "https://viecrypto.com?ref=C2AAFBC0C58F4010ABAF927927292F7E",
-  "https://scalelup.com?r=9DfUWK9txW",
-  "https://chillfaucet.in/?ref=fJvVDEgA",
-  "https://litetap.io/?ref=west1000",
-  "https://pandafaucet.com/?ref=16809",
   "https://r.adbtc.top/1922358",
-  "https://iaminer.com/r/24HWQJWN",
-  "https://bitfaucet.net/?r=1893",
+  "https://www.rewardjoy.com/?r=westrock",
+  "https://tap-coin.de/refer/user/8837",
+  "https://firefaucet.win/ref/482065",
+  "https://coinadster.com/?ref=349503",
+  "https://autofaucet.dutchycorp.space/?r=west1000",
+  "https://nevcoins.club/?ref=12681",
+  "https://earnclickhub.com/index.php?ref=29434",
+  "https://crinf.net/?login=true&ref=35954",
   "https://www.bestchange.com/?p=23349",
-  "https://koalafaucet.com/?ref=7368"
+
+  // TOP
+  "https://scalelup.com?r=9DfUWK9txW",
+
+  // NEW
+  "https://triplefaucet.com/U_BGHUD1ZEWWG06T",
+  "https://iaminer.com/r/24HWQJWN",
+  "https://viecrypto.com?ref=C2AAFBC0C58F4010ABAF927927292F7E",
+  "https://freebnb.pro?ref=qGcNnz6pxq",
+  "https://btclux.io/?ref=west1000",
+  "https://bnbfree.app/?r=1530",
+  "https://bitfaucet.net/?r=1893",
+  "https://koalafaucet.com/?ref=7368",
+  "https://pandafaucet.com/?ref=16809",
+  "https://chillfaucet.in/?ref=fJvVDEgA",
+  "https://litetap.io/?ref=west1000"
 ];
 
 document.querySelectorAll('.card .btn').forEach((btn, i) => {
