@@ -13,7 +13,7 @@ header h1{font-size:3rem;margin-bottom:15px;background:linear-gradient(90deg,#38
 header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:25px}
 .trust-bar{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:28px;animation:fadeInUp .8s ease-out .2s backwards}
 .trust-badge{background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.3);color:#bae6fd;padding:8px 16px;border-radius:20px;font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:6px}
-.promo-left{width:100%;max-width:1200px;margin-bottom:24px;display:flex;justify-content:flex-start;animation:fadeInUp .8s ease-out .25s backwards}
+.promo-left{width:100%;max-width:1200px;margin-bottom:24px;display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:16px;animation:fadeInUp .8s ease-out .25s backwards}
 .promo-left a{display:inline-block;border-radius:8px;overflow:hidden;line-height:0;transition:transform .25s ease,box-shadow .25s ease}
 .promo-left a:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(56,189,248,0.3)}
 .promo-left img{display:block;max-width:100%;height:auto}
@@ -55,6 +55,9 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
   <a href="https://triplefaucet.com/U_BGHUD1ZEWWG06T" target="_blank" rel="noopener noreferrer">
     <img src="https://triplefaucet.com/assets/images/promo/banner-468x60-light.png" width="468" height="60" alt="Earn free TRIPLE at triplefaucet.com">
   </a>
+  <a href="https://kronaz.com/?ref=8410" target="_blank" rel="noopener">
+    <img src="https://kronaz.com/media/kronaz-wide.gif" width="468" height="60" alt="KRONAZ — платформа оплачиваемых заданий">
+  </a>
 </div>
 
 <div class="container">
@@ -74,7 +77,7 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
   <!-- TOP (1) -->
   <div class="card"><div class="badge badge-top">TOP</div><div class="card-content"><h3>📈 Scalelup</h3><p>Discover a new way to earn crypto with a clean interface and multiple earning options.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Explore Scalelup</a></div>
 
-  <!-- NEW (11) -->
+  <!-- NEW (12) -->
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💎 TripleFaucet</h3><p>Brand new multi-currency faucet with generous payouts. Grab your free crypto daily with fast withdrawals.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join TripleFaucet</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>⛏️ IA Miner</h3><p>Explore crypto mining and earning opportunities with a clean and straightforward dashboard.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join IA Miner</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💼 Viecrypto</h3><p>Complete simple tasks and micro-jobs to earn crypto. Fast payouts and reliable support.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Viecrypto</a></div>
@@ -86,6 +89,7 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🐼 Panda Faucet</h3><p>Fun and rewarding crypto faucet. Join the panda community and start collecting coins!</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Panda Faucet</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🧊 Chill Faucet</h3><p>The most relaxing way to earn crypto. Claim your free coins with zero stress.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Chill & Earn</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>⚪ LiteTap</h3><p>Fast and easy Litecoin faucet. Tap to claim your LTC rewards every few minutes.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Tap for LTC</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🏗️ Kronaz</h3><p>Earn crypto through crane mini-game claims, mining rigs, and platform tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Kronaz</a></div>
 </div>
 
 <footer><div class="footer-content"><p>&copy; 2026 Crypto Earning Hub. All rights reserved. Invest time, earn crypto.</p><div class="visitor-counter"><span>Total Visitors:</span><a href="https://visitorbadge.io"><img src="https://visitorbadge.io" alt="Visitors" style="vertical-align:middle;height:24px"/></a></div></div></footer>
@@ -120,7 +124,8 @@ const urls = [
   "https://koalafaucet.com/?ref=7368",
   "https://pandafaucet.com/?ref=16809",
   "https://chillfaucet.in/?ref=fJvVDEgA",
-  "https://litetap.io/?ref=west1000"
+  "https://litetap.io/?ref=west1000",
+  "https://kronaz.com/?ref=8410"
 ];
 
 document.querySelectorAll('.card .btn').forEach((btn, i) => {
