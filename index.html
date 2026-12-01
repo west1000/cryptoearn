@@ -3,6 +3,13 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Top Crypto Earning Platforms</title>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MNTTG6TH');</script>
+<!-- End Google Tag Manager -->
 <style>
 :root{--bg-color:#0b1120;--card-bg:rgba(30,41,59,0.7);--accent:#38bdf8;--text-main:#f8fafc;--text-muted:#94a3b8}
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}
@@ -45,6 +52,10 @@ footer{margin-top:60px;color:var(--text-muted);font-size:.9rem;text-align:center
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MNTTG6TH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <header>
 <h1>Top Crypto Earning Platforms</h1>
 <p>Join the best trusted faucets, PTC sites, and crypto platforms via my referral links. Start earning free crypto today!</p>
@@ -131,6 +142,31 @@ const urls = [
 document.querySelectorAll('.card .btn').forEach((btn, i) => {
   if (urls[i]) btn.href = urls[i];
 });
+
+(function () {
+  window.dataLayer = window.dataLayer || [];
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('.card a.btn, .card a[href], .promo-left a[href]');
+    if (!link) return;
+
+    var card = link.closest('.card');
+    var titleEl = card ? card.querySelector('.card-content h3, h3, h2') : null;
+    var imgEl = link.querySelector('img');
+    var label =
+      (titleEl && titleEl.textContent.trim()) ||
+      (imgEl && imgEl.alt && imgEl.alt.trim()) ||
+      link.textContent.trim() ||
+      'unknown';
+
+    window.dataLayer.push({
+      event: 'hub_link_click',
+      click_label: label,
+      click_url: link.href || '',
+      click_area: link.closest('.promo-left') ? 'promo_banner' : 'faucet_card'
+    });
+  }, true);
+})();
 </script>
 </body>
 </html>
