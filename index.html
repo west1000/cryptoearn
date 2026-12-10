@@ -52,6 +52,7 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   animation:fadeInUp .8s ease-out .25s backwards
 }
 .promo-grid a{
+  position:relative;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -62,16 +63,31 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   padding:6px 10px;
   border:1px solid var(--border-subtle);
   box-shadow:0 6px 18px rgba(15,23,42,0.06);
-  transition:transform .25s ease,box-shadow .25s ease
+  transition:transform .25s ease,box-shadow .25s ease;
+  text-decoration:none;
+  color:#0369a1;
+  font-weight:700;
+  font-size:.95rem
 }
 .promo-grid a:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(2,132,199,0.18)}
 .promo-grid img{
+  position:relative;
+  z-index:2;
   display:block;
   width:auto;
   height:60px;
   max-width:100%;
   object-fit:contain;
   border-radius:6px
+}
+.promo-fallback{
+  position:relative;
+  z-index:1;
+  padding:0 12px;
+  text-align:center;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis
 }
 @media (max-width:760px){
   .promo-grid{grid-template-columns:1fr}
@@ -129,18 +145,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="promo-grid">
   <!-- Row 1: #3 BlitzDrop & #4 PlayNXC -->
   <a href="https://blitzdrop.org/?r=WKJSFYZX" target="_blank" rel="noopener noreferrer">
-    <img src="https://blitzdrop.org/img/banners/blitzdrop-468x60.gif" alt="BlitzDrop — free crypto faucet, every claim pays more">
+    <img src="blitzdrop-468x60.gif" alt="BlitzDrop — free crypto faucet, every claim pays more" onerror="this.style.display='none'">
+    <span class="promo-fallback">💧 BlitzDrop — Free Crypto Faucet</span>
   </a>
   <a href="https://playnxc.com/?ref=2CABEC73" target="_blank" rel="noopener noreferrer">
-    <img src="728banner (1).gif" alt="PlayNXC — Play games, claim faucets">
+    <img src="playnxc-728x90.gif" alt="PlayNXC — Play games, claim faucets" onerror="this.style.display='none'">
+    <span class="promo-fallback">🎮 PlayNXC — Play Games & Claim Faucets</span>
   </a>
 
   <!-- Row 2: TripleFaucet & Kronaz -->
   <a href="https://triplefaucet.com/U_BGHUD1ZEWWG06T" target="_blank" rel="noopener noreferrer">
-    <img src="https://triplefaucet.com/assets/images/promo/banner-468x60-light.png" alt="Earn free TRIPLE at triplefaucet.com">
+    <img src="banner-468x60-light.png" alt="Earn free TRIPLE at triplefaucet.com" onerror="this.style.display='none'">
+    <span class="promo-fallback">💎 TripleFaucet — Multi-Faucet Hub</span>
   </a>
   <a href="https://kronaz.com/?ref=8410" target="_blank" rel="noopener noreferrer">
-    <img src="https://kronaz.com/media/kronaz-wide.gif" alt="KRONAZ — платформа оплачиваемых заданий">
+    <img src="kronaz-wide.gif" alt="KRONAZ — платформа оплачиваемых заданий" onerror="this.style.display='none'">
+    <span class="promo-fallback">🏗️ Kronaz — Заработок в интернете</span>
   </a>
 </div>
 
@@ -242,9 +262,11 @@ document.querySelectorAll('.card .btn').forEach((btn, i) => {
     var card = link.closest('.card');
     var titleEl = card ? card.querySelector('.card-content h3, h3, h2') : null;
     var imgEl = link.querySelector('img');
+    var fallbackEl = link.querySelector('.promo-fallback');
     var label =
       (titleEl && titleEl.textContent.trim()) ||
       (imgEl && imgEl.alt && imgEl.alt.trim()) ||
+      (fallbackEl && fallbackEl.textContent.trim()) ||
       link.textContent.trim() ||
       'unknown';
 
