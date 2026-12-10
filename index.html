@@ -52,7 +52,6 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   animation:fadeInUp .8s ease-out .25s backwards
 }
 .promo-grid a{
-  position:relative;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -63,31 +62,16 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   padding:6px 10px;
   border:1px solid var(--border-subtle);
   box-shadow:0 6px 18px rgba(15,23,42,0.06);
-  transition:transform .25s ease,box-shadow .25s ease;
-  text-decoration:none;
-  color:#0369a1;
-  font-weight:700;
-  font-size:.95rem
+  transition:transform .25s ease,box-shadow .25s ease
 }
 .promo-grid a:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(2,132,199,0.18)}
 .promo-grid img{
-  position:relative;
-  z-index:2;
   display:block;
   width:auto;
   height:60px;
   max-width:100%;
   object-fit:contain;
   border-radius:6px
-}
-.promo-fallback{
-  position:relative;
-  z-index:1;
-  padding:0 12px;
-  text-align:center;
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis
 }
 @media (max-width:760px){
   .promo-grid{grid-template-columns:1fr}
@@ -145,22 +129,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="promo-grid">
   <!-- Row 1: #3 BlitzDrop & #4 PlayNXC -->
   <a href="https://blitzdrop.org/?r=WKJSFYZX" target="_blank" rel="noopener noreferrer">
-    <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='468' height='60' viewBox='0 0 468 60'%3E%3Crect width='468' height='60' rx='8' fill='%231e1b4b'/%3E%3Ccircle cx='34' cy='30' r='16' fill='%237c3aed'/%3E%3Ctext x='34' y='36' font-size='18' text-anchor='middle' fill='%23fff'%3E%E2%9A%A1%3C/text%3E%3Ctext x='62' y='27' font-family='Segoe UI,Arial,sans-serif' font-size='16' font-weight='800' fill='%23ffffff'%3EBLITZDROP FAUCET%3C/text%3E%3Ctext x='62' y='44' font-family='Segoe UI,Arial,sans-serif' font-size='11' fill='%23c4b5fd'%3EEvery claim pays more • Free crypto rewards%3C/text%3E%3Crect x='352' y='15' width='100' height='30' rx='6' fill='%238b5cf6'/%3E%3Ctext x='402' y='34' font-family='Segoe UI,Arial,sans-serif' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ECLAIM NOW%3C/text%3E%3C/svg%3E" alt="BlitzDrop — free crypto faucet, every claim pays more" onerror="this.style.display='none'">
-    <span class="promo-fallback">💧 BlitzDrop — Free Crypto Faucet</span>
+    <img src="blitzdrop-468x60.gif" alt="BlitzDrop — free crypto faucet, every claim pays more">
   </a>
   <a href="https://playnxc.com/?ref=2CABEC73" target="_blank" rel="noopener noreferrer">
-    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NjgiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA0NjggNjAiPjxyZWN0IHdpZHRoPSI0NjgiIGhlaWdodD0iNjAiIHJ4PSI4IiBmaWxsPSIjMGYxNzJhIi8+PGNpcmNsZSBjeD0iMzQiIGN5PSIzMCIgcj0iMTYiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNCIgeT0iMzYiIGZvbnQtc2l6ZT0iMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPvCfjrg8L3RleHQ+PHRleHQgeD0iNjIiIHk9IjI3IiBmb250LWZhbWlseT0iU2Vnb2UgVUksQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+UExBWU5YQzwvdGV4dD48dGV4dCB4PSI2MiIgeT0iNDQiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjOTRhM2I4Ij5QbGF5IGdhbWVzLCBjbGFpbSBmYXVjZXRzIC0gY3J5cHRvPC90ZXh0PjxyZWN0IHg9IjM1MiIgeT0iMTUiIHdpZHRoPSIxMDAiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjZjk3MzE2Ii8+PHRleHQgeD0iNDAyIiB5PSIzNCIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiPlBMQVkgJiBFT1JOPC90ZXh0Pjwvc3ZnPg==" alt="PlayNXC — Play games, claim faucets" onerror="this.style.display='none'">
-    <span class="promo-fallback">🎮 PlayNXC — Play Games & Claim Faucets</span>
+    <img src="728banner (1).gif" alt="PlayNXC — Play games, claim faucets">
   </a>
 
   <!-- Row 2: TripleFaucet & Kronaz -->
   <a href="https://triplefaucet.com/U_BGHUD1ZEWWG06T" target="_blank" rel="noopener noreferrer">
-    <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='468' height='60' viewBox='0 0 468 60'%3E%3Crect width='468' height='60' rx='8' fill='%230c4a6e'/%3E%3Ccircle cx='34' cy='30' r='16' fill='%230284c7'/%3E%3Ctext x='34' y='36' font-size='18' text-anchor='middle' fill='%23fff'%3E%F0%9F%92%8E%3C/text%3E%3Ctext x='62' y='27' font-family='Segoe UI,Arial,sans-serif' font-size='16' font-weight='800' fill='%23ffffff'%3ETRIPLEFAUCET%3C/text%3E%3Ctext x='62' y='44' font-family='Segoe UI,Arial,sans-serif' font-size='11' fill='%23bae6fd'%3EMulti-faucet hub • PTC • Shortlinks • Streaks%3C/text%3E%3Crect x='352' y='15' width='100' height='30' rx='6' fill='%230ea5e9'/%3E%3Ctext x='402' y='34' font-family='Segoe UI,Arial,sans-serif' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EJOIN FREE%3C/text%3E%3C/svg%3E" alt="Earn free TRIPLE at triplefaucet.com" onerror="this.style.display='none'">
-    <span class="promo-fallback">💎 TripleFaucet — Multi-Faucet Hub</span>
+    <img src="banner-468x60-light.png" alt="Earn free TRIPLE at triplefaucet.com">
   </a>
   <a href="https://kronaz.com/?ref=8410" target="_blank" rel="noopener noreferrer">
-    <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='468' height='60' viewBox='0 0 468 60'%3E%3Crect width='468' height='60' rx='8' fill='%23111827'/%3E%3Ccircle cx='34' cy='30' r='16' fill='%23059669'/%3E%3Ctext x='34' y='36' font-size='18' text-anchor='middle' fill='%23fff'%3E%F0%9F%8F%97%3C/text%3E%3Ctext x='62' y='27' font-family='Segoe UI,Arial,sans-serif' font-size='16' font-weight='800' fill='%23ffffff'%3EKRONAZ%3C/text%3E%3Ctext x='62' y='44' font-family='Segoe UI,Arial,sans-serif' font-size='11' fill='%23a7f3d0'%3ECrane claims • Paid tasks • Instant payouts%3C/text%3E%3Crect x='352' y='15' width='100' height='30' rx='6' fill='%2310b981'/%3E%3Ctext x='402' y='34' font-family='Segoe UI,Arial,sans-serif' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ESTART%3C/text%3E%3C/svg%3E" alt="KRONAZ — платформа оплачиваемых заданий" onerror="this.style.display='none'">
-    <span class="promo-fallback">🏗️ Kronaz — Заработок в интернете</span>
+    <img src="https://kronaz.com/media/kronaz-wide.gif" alt="KRONAZ — платформа оплачиваемых заданий">
   </a>
 </div>
 
@@ -262,11 +242,9 @@ document.querySelectorAll('.card .btn').forEach((btn, i) => {
     var card = link.closest('.card');
     var titleEl = card ? card.querySelector('.card-content h3, h3, h2') : null;
     var imgEl = link.querySelector('img');
-    var fallbackEl = link.querySelector('.promo-fallback');
     var label =
       (titleEl && titleEl.textContent.trim()) ||
       (imgEl && imgEl.alt && imgEl.alt.trim()) ||
-      (fallbackEl && fallbackEl.textContent.trim()) ||
       link.textContent.trim() ||
       'unknown';
 
