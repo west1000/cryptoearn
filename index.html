@@ -49,33 +49,27 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:16px;
+  justify-items:center;
   animation:fadeInUp .8s ease-out .25s backwards
 }
 .promo-grid a{
-  display:flex;
+  display:inline-flex;
   align-items:center;
   justify-content:center;
-  height:74px;
-  border-radius:10px;
+  border-radius:8px;
   overflow:hidden;
-  background:#fff;
-  padding:6px 10px;
-  border:1px solid var(--border-subtle);
-  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+  box-shadow:0 6px 18px rgba(15,23,42,0.1);
   transition:transform .25s ease,box-shadow .25s ease;
-  text-decoration:none;
-  color:#0369a1;
-  font-weight:700;
-  font-size:.95rem
+  text-decoration:none
 }
-.promo-grid a:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(2,132,199,0.18)}
+.promo-grid a:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(2,132,199,0.22)}
 .promo-grid img{
   display:block;
-  width:auto;
-  height:60px;
+  width:468px;
   max-width:100%;
-  object-fit:contain;
-  border-radius:6px
+  height:60px;
+  object-fit:fill;
+  border-radius:8px
 }
 @media (max-width:760px){
   .promo-grid{grid-template-columns:1fr}
@@ -153,10 +147,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="card"><div class="badge badge-hit">HIT</div><div class="card-content"><h3>💳 FaucetPay</h3><p>Micro-wallet and faucet hub for collecting instant payouts from hundreds of faucets with low fees and coin swaps.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join FaucetPay</a></div>
   <div class="card"><div class="badge badge-top">TOP</div><div class="card-content"><h3>👛 Cwallet</h3><p>Multi-asset wallet and earning hub supporting instant micro-transfers, swaps, tips, and reward tools.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Cwallet</a></div>
 
-  <!-- NEW (17) -->
+  <!-- NEW (20) -->
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🪙 Mix-Crypto</h3><p>Multi-currency faucet (LTC, USDT, BNB and more) with quick claims, tasks, and instant FaucetPay payouts.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Mix-Crypto</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🎮 PlayNXC</h3><p>Interactive earning platform combining games, tasks, and crypto rewards.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start on PlayNXC</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💧 BlitzDrop</h3><p>Crypto faucet platform offering regular claims, tasks, and rewards.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim on BlitzDrop</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>📦 BoxFaucet</h3><p>Crypto faucet platform featuring regular claims, reward boxes, and simple earning tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim on BoxFaucet</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🧱 BlockZen</h3><p>Crypto faucet and rewards hub offering free coin claims, bonuses, and daily tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join BlockZen</a></div>
+  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🏎️ CryptoRacer</h3><p>Gamified crypto faucet and earning platform with regular claims, tasks, and instant rewards.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Race & Earn</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💎 FreeBNB Pro</h3><p>Hourly BNB faucet with level bonuses, surveys, provably fair games, and an affiliate program.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start Earning BNB</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🟠 BTC Lux</h3><p>Hourly Bitcoin faucet and rewards hub featuring level-based claims, surveys, gift codes, and games.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim Bitcoin</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🚰 Faucetra</h3><p>Hourly DOGE faucet plus PTC ads, surf ads, and offerwalls with instant payouts to FaucetPay.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Faucetra</a></div>
@@ -201,6 +198,9 @@ const urls = [
   "https://mix-crypto.com/?ref=1418",
   "https://playnxc.com/?ref=2CABEC73",
   "https://blitzdrop.org/?r=WKJSFYZX",
+  "https://boxfaucet.xyz/?ref=RF2CFD20FD51",
+  "https://blockzen.xyz/?ref=RF2CFD20FD51",
+  "https://cryptoracer.xyz/?ref=RF2CFD20FD51",
   "https://freebnb.pro?ref=qGcNnz6pxq",
   "https://btclux.io/?ref=west1000",
   "https://faucetra.com/ref/TE5N7H",
