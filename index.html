@@ -42,6 +42,172 @@ header h1{font-size:3rem;margin-bottom:15px;background:linear-gradient(90deg,#02
 header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:25px}
 .trust-bar{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:28px;animation:fadeInUp .8s ease-out .2s backwards}
 .trust-badge{background:rgba(255,255,255,0.85);border:1px solid rgba(2,132,199,0.22);color:#0369a1;padding:8px 16px;border-radius:20px;font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:6px;box-shadow:0 4px 12px rgba(15,23,42,0.04)}
+.main-banner-container{
+  width:100%;
+  max-width:1200px;
+  margin-bottom:24px;
+  animation:fadeInUp .8s ease-out .22s backwards
+}
+.hero-banner-link{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  position:relative;
+  width:100%;
+  min-height:148px;
+  padding:22px 28px;
+  border-radius:16px;
+  overflow:hidden;
+  text-decoration:none;
+  color:#f8fafc;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(56,189,248,0.28),transparent 38%),
+    radial-gradient(circle at 52% 50%,rgba(168,85,247,0.24),transparent 42%),
+    radial-gradient(circle at 88% 75%,rgba(245,158,11,0.22),transparent 38%),
+    linear-gradient(120deg,#090d1a 0%,#111936 52%,#191438 100%);
+  border:1px solid rgba(125,211,252,0.28);
+  box-shadow:0 12px 30px rgba(15,23,42,0.2);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease
+}
+.animated-banner::after{
+  content:'';
+  position:absolute;
+  top:0;
+  left:-150%;
+  width:45%;
+  height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,0.18),transparent);
+  transform:skewX(-25deg);
+  animation:sweep 4.2s infinite ease-in-out;
+  pointer-events:none
+}
+.hero-banner-link:hover{
+  transform:translateY(-3px);
+  border-color:rgba(56,189,248,0.65);
+  box-shadow:0 18px 38px rgba(2,132,199,0.32)
+}
+.hb-brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  position:relative;
+  z-index:1;
+  flex-shrink:0
+}
+.hb-coin{
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.65rem;
+  font-weight:900;
+  color:#fef08a;
+  background:radial-gradient(circle at 30% 30%,#fde047,#eab308 65%,#a16207 100%);
+  box-shadow:0 0 22px rgba(250,204,21,0.45),inset 0 0 0 2px rgba(255,255,255,0.45)
+}
+.hb-brand-title{
+  font-size:1.65rem;
+  font-weight:900;
+  letter-spacing:.5px;
+  background:linear-gradient(90deg,#fde047,#f59e0b 55%,#38bdf8);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  line-height:1.15
+}
+.hb-brand-sub{
+  font-size:.88rem;
+  color:#cbd5e1;
+  margin-top:4px
+}
+.hb-faucets{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  flex-wrap:wrap;
+  position:relative;
+  z-index:1;
+  flex:1
+}
+.hb-faucet-box{
+  background:rgba(15,23,42,0.68);
+  border:1px solid rgba(56,189,248,0.35);
+  border-radius:12px;
+  padding:10px 16px;
+  min-width:155px;
+  text-align:center
+}
+.hb-faucet-box.f2{
+  border-color:rgba(192,132,252,0.45)
+}
+.hb-faucet-name{
+  font-size:.8rem;
+  font-weight:800;
+  letter-spacing:.8px;
+  color:#38bdf8
+}
+.hb-faucet-box.f2 .hb-faucet-name{
+  color:#d8b4fe
+}
+.hb-faucet-val{
+  font-size:1.05rem;
+  font-weight:800;
+  color:#ffffff;
+  margin-top:2px
+}
+.hb-center-tag{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  padding:8px 14px;
+  border-radius:999px;
+  background:linear-gradient(90deg,rgba(2,132,199,0.28),rgba(147,51,234,0.28));
+  border:1px solid rgba(255,255,255,0.2);
+  font-size:.82rem;
+  font-weight:800;
+  color:#fef08a;
+  text-transform:uppercase;
+  letter-spacing:.6px
+}
+.hb-cta-wrap{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:8px;
+  position:relative;
+  z-index:1;
+  flex-shrink:0
+}
+.hb-cta-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:13px 22px;
+  border-radius:12px;
+  font-size:.95rem;
+  font-weight:800;
+  color:#0f172a;
+  background:linear-gradient(90deg,#facc15,#f59e0b);
+  box-shadow:0 6px 20px rgba(245,158,11,0.4)
+}
+.hb-meta{
+  font-size:.8rem;
+  color:#cbd5e1;
+  font-weight:600
+}
+@media (max-width:980px){
+  .hero-banner-link{flex-direction:column;align-items:stretch;text-align:center}
+  .hb-brand{justify-content:center}
+  .hb-cta-wrap{align-items:center}
+}
+@keyframes sweep{
+  0%{left:-150%}
+  40%,100%{left:150%}
+}
 .promo-grid{
   width:100%;
   max-width:1200px;
@@ -124,6 +290,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 <div class="trust-bar"><div class="trust-badge">✅ Instant Payouts</div><div class="trust-badge">🔒 Secure & Trusted</div><div class="trust-badge">⚡ High Rates</div></div>
 
+<!-- Анимированный баннер Tap-Coin.de -->
+<div class="main-banner-container">
+  <a href="https://tap-coin.de/refer/user/8837" target="_blank" rel="noopener noreferrer" class="hero-banner-link animated-banner" aria-label="Tap-Coin.de — 2 Parallel Faucets, Claim Both Simultaneously">
+    <div class="hb-brand">
+      <div class="hb-coin">T</div>
+      <div>
+        <div class="hb-brand-title">TAP-COIN.DE</div>
+        <div class="hb-brand-sub">2 Parallel Faucets • Independent Timers</div>
+      </div>
+    </div>
+
+    <div class="hb-faucets">
+      <div class="hb-faucet-box">
+        <div class="hb-faucet-name">FAUCET #1</div>
+        <div class="hb-faucet-val">+100% Speed</div>
+      </div>
+      <div class="hb-center-tag">
+        <span>2 PARALLEL FAUCETS</span>
+        <span>EARN 2X FASTER</span>
+      </div>
+      <div class="hb-faucet-box f2">
+        <div class="hb-faucet-name">FAUCET #2</div>
+        <div class="hb-faucet-val">+100% Bonus</div>
+      </div>
+    </div>
+
+    <div class="hb-cta-wrap">
+      <span class="hb-cta-btn">START EARNING NOW →</span>
+      <span class="hb-meta">⚡ No Waiting • ✅ Instant Payouts</span>
+    </div>
+  </a>
+</div>
+
 <div class="promo-grid">
   <!-- Row 1: #3 BlitzDrop & #4 PlayNXC -->
   <a href="https://blitzdrop.org/?r=WKJSFYZX" target="_blank" rel="noopener noreferrer">
@@ -151,7 +350,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- SCRIPTS (after the 3 wallets) -->
   <div class="card"><div class="badge badge-top">SCRIPTS</div><div class="card-content"><h3>🧩 My Userscripts (GreasyFork)</h3><p>Custom browser userscripts by west1000 to automate routine steps, speed up navigation, and keep daily faucet claiming smooth.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Open Scripts on GreasyFork</a></div>
 
-  <!-- NEW (21) -->
+  <!-- NEW (20) -->
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>⚡ iGatePay Faucet</h3><p>Instant micro-faucet connected directly to iGatePay with quick claims and zero-commission routing to FaucetPay and Cwallet.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim on iGatePay</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🪙 Mix-Crypto</h3><p>Multi-currency faucet (LTC, USDT, BNB and more) with quick claims, tasks, and instant FaucetPay payouts.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Mix-Crypto</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🎮 PlayNXC</h3><p>Interactive earning platform combining games, tasks, and crypto rewards.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Start on PlayNXC</a></div>
@@ -165,7 +364,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🏗️ Kronaz</h3><p>Crypto earning platform combining crane claims, tasks, and payouts through FaucetPay.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Kronaz</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🎯 Nocid</h3><p>Task and faucet platform with reward activities, forge/progression mechanics, and FaucetPay withdrawals.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Nocid</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💎 TripleFaucet</h3><p>Multi-faucet hub (every 5m–2h) with TRIPLE rewards, daily streaks, PTC, shortlinks, and FaucetPay/WAX cashouts.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join TripleFaucet</a></div>
-  <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💼 Viecrypto</h3><p>Multi-coin faucet alongside PTC ads, YouTube tasks, shortlinks, offerwalls, and FaucetPay/Cwallet payouts.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Join Viecrypto</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>💧 BitFaucet</h3><p>Litecoin faucet with regular claims and payouts integrated with FaucetPay.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Claim LTC Now</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>🧊 Chill Faucet</h3><p>Relaxed crypto faucet for steady free coin claims and simple earning tasks.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Chill & Earn</a></div>
   <div class="card"><div class="badge badge-new">NEW</div><div class="card-content"><h3>⚪ LiteTap</h3><p>Hourly Litecoin faucet with a level system, surveys, promo gifts, cashback, and provably fair games.</p></div><a href="#" target="_blank" rel="noopener noreferrer" class="btn">Tap for LTC</a></div>
@@ -217,7 +415,6 @@ const urls = [
   "https://kronaz.com/?ref=8410",
   "https://nocid.fun/r/jja62a8",
   "https://triplefaucet.com/U_BGHUD1ZEWWG06T",
-  "https://viecrypto.com?ref=7BD4CA1872974552A6D75EA704E4D25A",
   "https://bitfaucet.net/?r=1893",
   "https://chillfaucet.in/?ref=fJvVDEgA",
   "https://litetap.io/?ref=west1000",
@@ -250,23 +447,26 @@ document.querySelectorAll('.card .btn').forEach((btn, i) => {
   window.dataLayer = window.dataLayer || [];
 
   document.addEventListener('click', function (e) {
-    var link = e.target.closest('.card a.btn, .card a[href], .promo-grid a[href]');
+    var link = e.target.closest('.card a.btn, .card a[href], .main-banner-container a[href], .promo-grid a[href]');
     if (!link) return;
 
     var card = link.closest('.card');
     var titleEl = card ? card.querySelector('.card-content h3, h3, h2') : null;
-    var imgEl = link.querySelector('img');
     var label =
       (titleEl && titleEl.textContent.trim()) ||
-      (imgEl && imgEl.alt && imgEl.alt.trim()) ||
+      link.getAttribute('aria-label') ||
       link.textContent.trim() ||
       'unknown';
+
+    var area = 'faucet_card';
+    if (link.closest('.main-banner-container')) area = 'hero_banner';
+    else if (link.closest('.promo-grid')) area = 'promo_banner';
 
     window.dataLayer.push({
       event: 'hub_link_click',
       click_label: label,
       click_url: link.href || '',
-      click_area: link.closest('.promo-grid') ? 'promo_banner' : 'faucet_card'
+      click_area: area
     });
   }, true);
 })();
