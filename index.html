@@ -55,8 +55,8 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   gap:14px;
   position:relative;
   width:100%;
-  min-height:84px;
-  padding:12px 20px;
+  min-height:76px;
+  padding:10px 20px;
   border-radius:14px;
   overflow:hidden;
   text-decoration:none;
@@ -96,20 +96,20 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   flex-shrink:0
 }
 .hb-coin{
-  width:42px;
-  height:42px;
+  width:40px;
+  height:40px;
   border-radius:50%;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:1.25rem;
+  font-size:1.2rem;
   font-weight:900;
   color:#fef08a;
   background:radial-gradient(circle at 30% 30%,#fde047,#eab308 65%,#a16207 100%);
   box-shadow:0 0 16px rgba(250,204,21,0.4),inset 0 0 0 2px rgba(255,255,255,0.45)
 }
 .hb-brand-title{
-  font-size:1.3rem;
+  font-size:1.25rem;
   font-weight:900;
   letter-spacing:.4px;
   background:linear-gradient(90deg,#fde047,#f59e0b 55%,#38bdf8);
@@ -118,7 +118,7 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   line-height:1.1
 }
 .hb-brand-sub{
-  font-size:.78rem;
+  font-size:.76rem;
   color:#cbd5e1;
   margin-top:2px
 }
@@ -126,34 +126,36 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
+  gap:8px;
+  flex-wrap:nowrap;
   position:relative;
   z-index:1;
-  flex:1
+  flex:1;
+  min-width:0
 }
 .hb-faucet-box{
   background:rgba(15,23,42,0.72);
   border:1px solid rgba(56,189,248,0.35);
   border-radius:10px;
-  padding:6px 12px;
-  min-width:122px;
+  padding:5px 10px;
+  min-width:0;
+  white-space:nowrap;
   text-align:center
 }
 .hb-faucet-box.f2{
   border-color:rgba(192,132,252,0.45)
 }
 .hb-faucet-name{
-  font-size:.7rem;
+  font-size:.66rem;
   font-weight:800;
-  letter-spacing:.7px;
+  letter-spacing:.6px;
   color:#38bdf8
 }
 .hb-faucet-box.f2 .hb-faucet-name{
   color:#d8b4fe
 }
 .hb-faucet-val{
-  font-size:.9rem;
+  font-size:.82rem;
   font-weight:800;
   color:#ffffff;
   margin-top:1px
@@ -163,22 +165,23 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   flex-direction:column;
   align-items:center;
   gap:1px;
-  padding:6px 12px;
+  padding:5px 10px;
   border-radius:10px;
   background:linear-gradient(90deg,rgba(2,132,199,0.28),rgba(147,51,234,0.28));
   border:1px solid rgba(255,255,255,0.2);
-  font-size:.72rem;
+  font-size:.68rem;
   font-weight:800;
   color:#fef08a;
   text-transform:uppercase;
-  letter-spacing:.5px;
-  line-height:1.2
+  letter-spacing:.4px;
+  line-height:1.15;
+  white-space:nowrap
 }
 .hb-cta-wrap{
   display:flex;
   flex-direction:column;
   align-items:flex-end;
-  gap:4px;
+  gap:3px;
   position:relative;
   z-index:1;
   flex-shrink:0
@@ -187,26 +190,32 @@ header p{color:var(--text-muted);font-size:1.1rem;line-height:1.6;margin-bottom:
   display:inline-flex;
   align-items:center;
   gap:6px;
-  padding:9px 16px;
+  padding:8px 15px;
   border-radius:10px;
-  font-size:.86rem;
+  font-size:.84rem;
   font-weight:800;
   color:#0f172a;
   background:linear-gradient(90deg,#facc15,#f59e0b);
-  box-shadow:0 4px 14px rgba(245,158,11,0.35)
+  box-shadow:0 4px 14px rgba(245,158,11,0.35);
+  white-space:nowrap
 }
 .hb-meta{
-  font-size:.72rem;
+  font-size:.7rem;
   color:#cbd5e1;
-  font-weight:600
+  font-weight:600;
+  white-space:nowrap
 }
-@media (max-width:1020px){
-  .hero-banner-link{flex-wrap:wrap;justify-content:center;padding:12px 16px}
+@media (max-width:1060px){
+  .hero-banner-link{flex-wrap:wrap;justify-content:center;padding:10px 14px}
   .hb-cta-wrap{align-items:center}
 }
 @media (max-width:640px){
-  .hero-banner-link{flex-direction:column;align-items:center;text-align:center;gap:8px;padding:10px 12px}
-  .hb-faucet-box{min-width:105px;padding:5px 9px}
+  .hero-banner-link{flex-direction:column;align-items:center;text-align:center;gap:8px;padding:10px 10px}
+  .hb-faucets{gap:5px;width:100%}
+  .hb-faucet-box{padding:4px 7px;flex:1}
+  .hb-faucet-name{font-size:.6rem}
+  .hb-faucet-val{font-size:.74rem}
+  .hb-center-tag{padding:4px 7px;font-size:.6rem}
   .hb-cta-btn{padding:8px 14px;font-size:.82rem}
 }
 @keyframes sweep{
